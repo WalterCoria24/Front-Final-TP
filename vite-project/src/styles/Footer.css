@@ -1,0 +1,50 @@
+.main-footer {
+    margin-top: 50px;
+    width: 100%;
+}
+
+.footer-marcas {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 22px;
+    background: black;
+    box-shadow: 1px 1px 30px black;
+}
+
+.footer-marcas img {
+    width: 50px;
+    height: 50px;
+    transition: transform 0.3s ease;
+}
+
+.footer-marcas img:hover {
+    transform: scale(1.2);
+}
+
+
+.footer-nav {
+    background-color: rgba(0, 0, 0, 0.9);
+    padding: 20px;
+    text-align: center;
+}
+
+.footer-nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+    margin-bottom: 10px;
+}
+
+.footer-nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.footer-nav p {
+    font-size: 0.8rem;
+    color: #888;
+    margin: 0;
+}

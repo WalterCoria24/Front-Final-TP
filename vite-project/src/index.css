@@ -1,0 +1,14 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #b50000;
+  background: linear-gradient(19deg, rgba(181, 0, 0, 1) 0%, rgba(48, 8, 8, 1) 80%);
+  min-height: 100vh;
+  color: white;
+  font-family: sans-serif;
+}
